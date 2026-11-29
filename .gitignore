@@ -1,0 +1,35 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Secrets & environment files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.jks
+*credentials*
+*secret*
+
+# Raw datasets (excluded from cloud deployment)
+data/raw/
+
+# Unused model artifacts (only pm25_multi_horizon_forecaster.joblib is needed at runtime)
+models/pm25_24h_forecaster.joblib
+models/model_evaluation_report.json
+models/*.png
+
+# Mobile app (managed in its own git repo for EAS builds; not needed on Render)
+mobile/
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log

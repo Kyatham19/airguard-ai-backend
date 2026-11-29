@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: airguard-ai-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r mobile_backend/requirements.txt
+    startCommand: uvicorn main:app --app-dir mobile_backend --host 0.0.0.0 --port $PORT --workers 1
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: ALLOWED_ORIGINS
+        value: "*"

@@ -1,0 +1,14 @@
+# Exclude mobile frontend, raw datasets, local caches, and web-only artifacts
+mobile/
+data/raw/
+**/__pycache__/
+**/*.pyc
+.git/
+.gitignore
+.expo/
+.venv/
+venv/
+*.log
+*.png
+models/pm25_24h_forecaster.joblib
+models/model_evaluation_report.json
