@@ -3,6 +3,10 @@
 
 AirGuard AI is an AI/ML-based air quality monitoring and prediction system focused on Hyderabad. It analyzes air quality data, identifies pollution hotspots and probable contributors, predicts future PM2.5 levels, and provides health recommendations.
 
+## project_ppt and demo_link 
+(google drive) https://drive.google.com/drive/folders/1wFfClwh2m3vhWZelAucKlKODACB6H-SZ?usp=sharing
+
+
 ## Objectives
 
 - Monitor air quality across different localities.
