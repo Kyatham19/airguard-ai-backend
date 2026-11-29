@@ -1,0 +1,27 @@
+# Dependencies & Expo caches
+node_modules/
+.expo/
+dist/
+web-build/
+coverage/
+
+# Native build folders
+android/
+ios/
+
+# Environment & secrets
+.env
+.env.*
+
+# Signing credentials & keys
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# OS
+.DS_Store
+Thumbs.db
+*.log

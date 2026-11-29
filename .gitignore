@@ -26,9 +26,6 @@ models/pm25_24h_forecaster.joblib
 models/model_evaluation_report.json
 models/*.png
 
-# Mobile app (managed in its own git repo for EAS builds; not needed on Render)
-mobile/
-
 # OS & logs
 .DS_Store
 Thumbs.db
