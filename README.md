@@ -32,21 +32,7 @@ AirGuard AI is an AI/ML-based air quality monitoring and prediction system focus
 | Mobile Application | React Native, Expo, TypeScript |
 | Deployment | Render |
 
-## System Workflow
 
-```mermaid
-flowchart TD
-    A[Air Quality Data] --> B[Data Processing]
-    B --> C[Machine Learning Model]
-    C --> D[Pollution Prediction]
-    B --> E[Hotspot and Source Analysis]
-    D --> F[FastAPI Backend]
-    E --> F
-    F --> G[Streamlit Dashboard]
-    F --> H[Mobile Application]
-    G --> I[Visualizations and Insights]
-    H --> J[AQI, Forecasts and Health Advice]
-```
 
 ## Methodology
 
@@ -91,27 +77,6 @@ npx expo start
 
 Open Expo Go on your phone and scan the QR code.
 
-## Production API
-
-The backend is deployed on Render.
-
-- API: https://airguard-ai-api.onrender.com
-- API Documentation: https://airguard-ai-api.onrender.com/docs
-
-## Future Scope
-
-- Integrate automated real-time air quality data.
-- Improve forecasting with LSTM, GRU, and Transformer models.
-- Extend predictions to 48–72 hours.
-- Include additional environmental and activity data.
-- Expand the system to more cities.
-
-## Limitations
-
-- Prediction accuracy depends on data quality and availability.
-- Pollution source analysis indicates probable contributors.
-- Live data availability and update frequency depend on external sources.
-- Forecasts are estimates and may differ from actual conditions.
 
 ## Conclusion
 
